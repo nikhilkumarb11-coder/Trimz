@@ -1,9 +1,9 @@
-const CACHE = "trimz-desk-v10";
+const CACHE = "trimz-desk-v11";
 const FILES = [
   "./trimz.html",
   "./sheet-sync.js",
   "./manifest.webmanifest",
-  "./trimz-logo.jpg",
+  "./trimz-logo.png",
   "./icons/trimz-192.png",
   "./icons/trimz-512.png",
   "./icons/trimz-180.png"
